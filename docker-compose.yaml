@@ -12,9 +12,9 @@ services:
 
     environment:
       MINIO_ROOT_USER: admin #- CHANGE THIS YOUR USERNAME
-      MINIO_ROOT_PASSWORD: ChangeThisToAStrongPassword # -- CHANGE THIS YOUR PASSWORD
+      MINIO_ROOT_PASSWORD: YourPassword # -- CHANGE THIS YOUR PASSWORD
 
     volumes:
-      - ./data:/data
+      - ./data:/data #change /data to a new name if you are creating second instance of minio
 
     command: server /data --console-address ":9001" #DON'T CHANGE THIS
